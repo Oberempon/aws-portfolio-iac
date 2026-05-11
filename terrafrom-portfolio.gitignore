@@ -1,0 +1,13 @@
+# Terraform state files — contain sensitive info, never push these
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.lock.hcl
+
+# AWS credentials — never push these
+*.pem
+.aws/
+
+# OS files
+.DS_Store
+Thumbs.db
